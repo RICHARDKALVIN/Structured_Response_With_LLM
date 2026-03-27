@@ -7,6 +7,10 @@ class UserModel(BaseModel):
     phone_number : int = Field(..., description="The phone number of the user")
     city : str = Field(..., description="The city of the user")
 
+class ResponseModel(BaseModel):
+    total_char : int = Field(..., description="The total number of characters in the response")
+    answer : str = Field(..., description="The answer to the question")
+
 class UserModel2(BaseModel):
     name: Optional[str] = Field(
         default=None,
